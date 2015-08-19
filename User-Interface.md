@@ -11,3 +11,11 @@ When is your turn, you are able to choose a block to sink your opponent's ship. 
 ## Win and Lose
 When one site's ships are all destroyed . The other site would win this game and the game would stop.
 ![asdfw](https://github.com/neroc7/battleship/blob/master/image/Screen%20Shot%202015-08-19%20at%204.46.49%20PM.png?raw=true)
+
+## Play with Friend
+You can play with your friend within this game. Before the game started, click the "friend" button instead of "random" on the right side. Then you would get a URL, copy this to friend, after you friend opened it, you two would in same match.
+![](https://github.com/neroc7/battleship/blob/master/image/Screen%20Shot%202015-08-19%20at%204.55.25%20PM.png?raw=true)
+
+## Language setting
+You can choose the language you like to display, just click the Language button on right top.
+![](https://github.com/neroc7/battleship/blob/master/image/Screen%20Shot%202015-08-19%20at%204.54.54%20PM.png?raw=true)
