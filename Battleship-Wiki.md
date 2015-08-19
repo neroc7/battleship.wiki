@@ -1,8 +1,9 @@
 Welcome to the battleship wiki!
 
-1.asdkfhasdkfjjna
+**Team Member**
+Ping Cheng 
+Woi Chong Lim
+Josh
 
-sadfas
-
-
-asdkfkwefjk
+**Title**
+Battleship
