@@ -9,6 +9,7 @@ To start each player must place all of their battleships on their respective gri
 
 A guess consists of a player choosing a location on a grid, for example B7. If the guess was on the location of a battleship a hit will be displayed accompanied with an explosion sound however a miss will be displayed if it hit nothing accompanied by a splash. Both players should then have this shot marked on their grids to keep track of what has been done.  A hit should be marked with a red cross  and a miss should be marked with a white circle.
 
+[[images/battleship_board.jpg]]
 
 ## 6. Assets
 
