@@ -1,1 +1,1 @@
-![](https://github.com/neroc7/battleship/blob/master/image/11895497_10153353592958311_628879285_o.jpg?raw=true)
+![](https://github.com/neroc7/battleship/blob/master/image/11895587_10153353662453311_53648360_o.jpg?raw=true)
