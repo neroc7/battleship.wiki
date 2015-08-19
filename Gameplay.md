@@ -1,4 +1,4 @@
-Gameplay
+## Gameplay
 
 The overall objective of the game is to sink your opponents battleships before you lose all of your battleships. Each player should have two grids on their side of the game, hidden from the opposing player, one for their own battleships and the opponents guesses and one grid for your own guess. 
 
