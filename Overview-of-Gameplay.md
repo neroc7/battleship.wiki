@@ -11,3 +11,4 @@ Console version
 ![console](https://github.com/neroc7/battleship/blob/master/image/iSink-U-My-screen.-My-big-ship-has-been-hit.-Not-good.-550x330.jpg?raw=true)
 
 ## Visual and Audio Style
+Visual and audio style could be huge vary by different platform, usually mobile version use 2D graphic and simple sound effects. However, versions of game console could have 3D model to represent our ships and opponent's ships.
