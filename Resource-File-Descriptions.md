@@ -33,3 +33,15 @@ SplashBack - SwinGame Splashback screen
 Swinburne - Swinburne Logo  
 SwinGameAni.jpg - Swingame Gear animation  
 SwinGameAni.png - Swingame Text animation  
+
+
+## Sounds
+
+error - Error sound  
+hit - Hit sound  
+horrordrone -  
+lose - Loss Sound  
+sink - Sinking Sound  
+SwinGameStart - SwinGame Starting Sound  
+watershot - Shot hitting water  
+winner - Winning Sound  
