@@ -1,8 +1,8 @@
 Images
-deploy - The Deployment Screen
-deploy_button_hl - The highlight when a ship is selected for deployment
-deploy_dir_button_horiz - Buttons for when the horizontal direction is selected
-deploy_dir_button_vert - Buttons for when the vertical direction is selected
+deploy - The Deployment Screen  
+deploy_button_hl - The highlight when a ship is selected for deployment  
+deploy_dir_button_horiz - Buttons for when the horizontal direction is selected  
+deploy_dir_button_vert - Buttons for when the vertical direction is selected  
 deploy_play_button - The Play Button
 deploy_randomize_button - Randomize ship deployment button
 discover - The discovery screen
